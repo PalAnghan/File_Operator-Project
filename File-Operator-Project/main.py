@@ -80,27 +80,6 @@ class JournalManager:
                         print("File already exists. Unable to delete the journal file.", e)
             else:
                 print("Deletion canceled.")
-    '''
-    def delete_journal(self):
-        confirmation = input(
-            "Are you sure you want to delete all journal entries? (yes/no): "
-            )
-
-        if confirmation.lower() == "yes":
-            try:
-                os.remove("journal.txt")
-                print("All journal entries have been deleted.")
-
-            except FileNotFoundError:
-                print("No journal entries to delete.")
-
-            except PermissionError:
-                print("Permission denied. Unable to delete the journal file.")
-
-        else:
-            print("Deletion canceled.")
-
-     '''
     
     def Menu_Driven(self):
          print("Welcome to Personal Journal Manager!")
