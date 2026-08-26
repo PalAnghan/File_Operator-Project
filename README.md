@@ -11,6 +11,10 @@
 ![Status](https://img.shields.io/badge/Status-Completed-2ea44f?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
 
+<br/>
+
+[![Watch Demo](https://img.shields.io/badge/▶%20Watch%20Demo%20Video-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1YV1vlT-3mw4UkBNgg-uscpgH5oj9foln/view?usp=sharing)
+
 </div>
 
 ---
@@ -23,6 +27,18 @@ The project was built as **Project 6: File Operator** for **Red & White Skill Ed
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&width=100%25" width="100%"/>
+</div>
+
+---
+
+## 🎬 Demo Video
+
+<div align="center">
+
+Watch the full walkthrough of the Personal Journal Manager in action — adding, viewing, searching, and deleting journal entries.
+
+[![Watch the Demo](https://img.shields.io/badge/▶️%20Click%20to%20Watch%20on%20Google%20Drive-FF4136?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1YV1vlT-3mw4UkBNgg-uscpgH5oj9foln/view?usp=sharing)
+
 </div>
 
 ---
